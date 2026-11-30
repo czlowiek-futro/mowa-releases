@@ -6,6 +6,15 @@
     <description>Aktualizacje Mowy dla macOS</description>
     <language>pl</language>
     <item>
+      <title>Mowa 0.2.73</title>
+      <pubDate>Mon, 30 Nov 2026 10:33:36 GMT</pubDate>
+      <sparkle:version>75</sparkle:version>
+      <sparkle:shortVersionString>0.2.73</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;li&gt;Mowa ma nową ikonę: niebieskie fale głosu na beżowej płytce. Pasuje do Głowy, więc w Docku łatwo rozpoznasz obie aplikacje obok siebie.&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/czlowiek-futro/mowa-releases/releases/download/v0.2.73/Mowa-0.2.73.zip" length="5091099" type="application/octet-stream" sparkle:edSignature="1zo3vNr/J+MD1HecW64Ih0WIu6VPf8tSBflZoCzFPOVqdF8y6ZkG0GgUhjbeq3T0t5DgZEy2NGwvztEaD0lNAw==" />
+    </item>
+    <item>
       <title>Mowa 0.2.72</title>
       <pubDate>Fri, 27 Nov 2026 13:32:52 GMT</pubDate>
       <sparkle:version>74</sparkle:version>
