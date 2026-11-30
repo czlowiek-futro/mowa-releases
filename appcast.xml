@@ -6,6 +6,20 @@
     <description>Aktualizacje Mowy dla macOS</description>
     <language>pl</language>
     <item>
+      <title>Mowa 0.2.74</title>
+      <pubDate>Mon, 30 Nov 2026 14:52:00 GMT</pubDate>
+      <sparkle:version>76</sparkle:version>
+      <sparkle:shortVersionString>0.2.74</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;h2&gt;Notatka pod Fn+Control, spotkanie pod Fn+Option&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Fn+Control zaczyna i kończy notatkę głosową, a Fn+Option spotkanie. Szybką notatkę robisz częściej niż spotkanie, więc dostała wygodniejszy skrót.&lt;/li&gt;
+&lt;li&gt;Jeśli nie zmieniałeś tych skrótów, zamienią się same po aktualizacji. Własne przypisania z Ustawień → Skróty zostają bez zmian.&lt;/li&gt;
+&lt;li&gt;Panel z paska menu, pasek boczny biblioteki i Ustawienia od razu pokazują nowe skróty.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/czlowiek-futro/mowa-releases/releases/download/v0.2.74/Mowa-0.2.74.zip" length="5092588" type="application/octet-stream" sparkle:edSignature="XrHZg/nHNFLYAK2ymXiZofankCWzhlKE3pacRt2sArzQ7JEW//TQADFlWlsdE7MS0UO/WpWia6oWfYY2g01HBQ==" />
+    </item>
+    <item>
       <title>Mowa 0.2.73</title>
       <pubDate>Mon, 30 Nov 2026 10:33:36 GMT</pubDate>
       <sparkle:version>75</sparkle:version>
