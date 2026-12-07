@@ -6,6 +6,20 @@
     <description>Aktualizacje Mowy dla macOS</description>
     <language>pl</language>
     <item>
+      <title>Mowa 0.2.75</title>
+      <pubDate>Mon, 07 Dec 2026 13:37:25 GMT</pubDate>
+      <sparkle:version>77</sparkle:version>
+      <sparkle:shortVersionString>0.2.75</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;
+&lt;li&gt;Jeśli plik jednej sesji się uszkodzi, Mowa i tak się uruchomi, a reszta biblioteki będzie na swoim miejscu. Dotąd taki plik zatrzymywał aplikację przy starcie.&lt;/li&gt;
+&lt;li&gt;Na górze listy „Wszystkie” zobaczysz wtedy wiersz „Nie można odczytać sesji” z nazwą folderu. Przycisk „Pokaż w Finderze” otwiera ten folder, więc możesz odzyskać nagranie albo je usunąć.&lt;/li&gt;
+&lt;li&gt;Mowa nie zmienia ani nie usuwa uszkodzonego pliku. Audio z tej sesji zostaje na dysku, a synchronizacja iCloud nie usuwa tej notatki z iPhone'a.&lt;/li&gt;
+&lt;li&gt;Ikonka Mowy w pasku menu to teraz trzy fale głosu, takie jak w nowej ikonie aplikacji. Te same fale są znakiem Mowy w bibliotece, w pierwszych krokach i na pustym ekranie biblioteki.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/czlowiek-futro/mowa-releases/releases/download/v0.2.75/Mowa-0.2.75.zip" length="5133258" type="application/octet-stream" sparkle:edSignature="Ux6uYDxWgsMhgWSa264711MvTrCYdryvMeJuQzYT2Z9wHXB8lPXTmk0Z60yqCJ9YUlY5qKL2c72hWKZcN1KeAQ==" />
+    </item>
+    <item>
       <title>Mowa 0.2.74</title>
       <pubDate>Mon, 30 Nov 2026 14:52:00 GMT</pubDate>
       <sparkle:version>76</sparkle:version>
