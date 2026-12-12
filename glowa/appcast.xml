@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>Głowa</title>
+    <link>https://github.com/czlowiek-futro/mowa-releases</link>
+    <description>Aktualizacje: Głowa dla macOS</description>
+    <language>pl</language>
+    <item>
+      <title>Głowa 0.1.82</title>
+      <pubDate>Sat, 12 Dec 2026 15:19:20 GMT</pubDate>
+      <sparkle:version>83</sparkle:version>
+      <sparkle:shortVersionString>0.1.82</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;
+&lt;li&gt;Nowa sekcja „Tagi” w lewym panelu: Projekty, Słowa kluczowe, Osoby, Źródła i Pytania.&lt;/li&gt;
+&lt;li&gt;Projekty mają własną stronę ze stanem (aktywny, wstrzymany, zakończony) i opisem.&lt;/li&gt;
+&lt;li&gt;Na stronie tagu jest krótki opis: „Co to jest?” albo „Kto to jest?”.&lt;/li&gt;
+&lt;li&gt;W materiałach pole „Oryginał” otwiera plik albo stronę jednym kliknięciem.&lt;/li&gt;
+&lt;li&gt;W prawej kolumnie notatki tagi są pogrupowane według rodzaju.&lt;/li&gt;
+&lt;li&gt;„Hasła” nazywają się teraz „Słowa kluczowe”. Przy pierwszym starcie Głowa sama przepisze notatki, a wcześniej zrobi ich kopię.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/czlowiek-futro/mowa-releases/releases/download/glowa-v0.1.82/Glowa-0.1.82.zip" length="12390493" type="application/octet-stream" sparkle:edSignature="w22ZCIIokF+3HhZbR6Au1XXg9MJmx7562Djcv8rFN7Cy5A1WLd7UUydgI8GFVflYH07ydj1wLYZMv4aMThRJDQ==" />
+    </item>
+  </channel>
+</rss>
