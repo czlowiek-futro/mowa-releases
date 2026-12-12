@@ -6,6 +6,33 @@
     <description>Aktualizacje: Głowa dla macOS</description>
     <language>pl</language>
     <item>
+      <title>Głowa 0.1.90</title>
+      <pubDate>Sat, 12 Dec 2026 21:00:41 GMT</pubDate>
+      <sparkle:version>91</sparkle:version>
+      <sparkle:shortVersionString>0.1.90</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;h2&gt;Głowa 0.1.90&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Zadania jako notatki&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Każde zadanie to teraz osobna notatka w folderze „Zadania”. Kliknij tytuł zadania, a otworzy się jak notatka: z listą, statusem, terminem, osobą i polem „Kontekst” na szczegóły.&lt;/li&gt;
+&lt;li&gt;Zadania mają trzy statusy: Nierozpoczęte, W trakcie i Zrobione. Status zmienisz w menu „⋯” albo klikając kwadracik. Zadanie w trakcie samo trafia na „Na ten tydzień”, a po zmianie możesz kliknąć „Cofnij”.&lt;/li&gt;
+&lt;li&gt;„Dodaj z kontekstem” (⌘↩) w wierszu „Nowe zadanie” od razu otwiera zadanie, żeby dopisać więcej. Po „#” wybierzesz projekt, słowo kluczowe albo osobę. Zadanie bez tytułu dostaje go od AI.&lt;/li&gt;
+&lt;li&gt;Zadanie dodasz też z dziennika (kafelek „Zadanie”) i skrótem ⇧⌘N.&lt;/li&gt;
+&lt;li&gt;Zadanie z „Wyciągnij zadania” zapamiętuje fragment notatki, z którego pochodzi, i dostaje pasujące osoby i słowa kluczowe. Zaznacz słowa w „Notatkach AI” i kliknij „Zrób zadanie”, a cały zapisek zamienisz w zadanie z menu „⋯”.&lt;/li&gt;
+&lt;li&gt;Przy pierwszym uruchomieniu Głowa przeniesie Twoje dotychczasowe zadania do osobnych plików. Przedtem zrobi kopię notatek.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Lepsze tagi od AI&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;„Podpowiedz powiązania” znajduje w notatce więcej tagów: osoby, źródła, projekty, pytania i słowa kluczowe, także te poboczne. Najważniejsze słowa kluczowe stoją na górze prawej kolumny.&lt;/li&gt;
+&lt;li&gt;Pewne nowe osoby, główne słowa kluczowe i nazwy własne AI zakłada sama, bez klikania ✓. Przez tydzień mają na swojej stronie dopisek „nowy od AI”. Reszta czeka na Twoje ✓.&lt;/li&gt;
+&lt;li&gt;Jeśli tag od AI Ci nie pasuje, kliknij ✕: link znika i nie wraca, a pusty tag sam się usuwa.&lt;/li&gt;
+&lt;li&gt;Gdy coś ma w notatce inną nazwę („Tomasz” zamiast „Tomek”), na stronie tagu pojawi się propozycja „Dodaj inną nazwę”.&lt;/li&gt;
+&lt;li&gt;Nowy tag od razu dopina się do starszych notatek i zadań, które go wymieniają. Za darmo, bez AI.&lt;/li&gt;
+&lt;li&gt;W Ustawieniach → AI możesz przejrzeć stare notatki przez AI za połowę ceny. Najpierw zobaczysz koszt, a Głowa zrobi kopię notatek. Jedno „Podpowiedz powiązania” kosztuje około 3–5 groszy.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/czlowiek-futro/mowa-releases/releases/download/glowa-v0.1.90/Glowa-0.1.90.zip" length="14298475" type="application/octet-stream" sparkle:edSignature="NhQxkBDc4lxlOxrgcdoH93fbb4PAMaYHFRNDs8MO8+0yiuoyb/NLtLwvkI0fxsRlHwp2YMl2HliAg5VJow5KDA==" />
+    </item>
+    <item>
       <title>Głowa 0.1.87</title>
       <pubDate>Sat, 12 Dec 2026 17:35:00 GMT</pubDate>
       <sparkle:version>88</sparkle:version>
