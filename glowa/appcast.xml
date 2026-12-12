@@ -6,6 +6,21 @@
     <description>Aktualizacje: Głowa dla macOS</description>
     <language>pl</language>
     <item>
+      <title>Głowa 0.1.87</title>
+      <pubDate>Sat, 12 Dec 2026 17:35:00 GMT</pubDate>
+      <sparkle:version>88</sparkle:version>
+      <sparkle:shortVersionString>0.1.87</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;
+&lt;li&gt;AI sama dopisuje do notatki słowa kluczowe, osoby, źródła, projekty i pytania, które już masz. Pyta tylko o nowe.&lt;/li&gt;
+&lt;li&gt;Nazwy z Twojego tekstu, które Głowa rozpoznaje bez AI, dopisują się same, gdy wyjdziesz z „Moich notatek”. Niechciane powiązanie usuniesz krzyżykiem i nie wróci.&lt;/li&gt;
+&lt;li&gt;Sekcja „Powiązane notatki” zniknęła z notatki. Nic nie zostało usunięte z plików.&lt;/li&gt;
+&lt;li&gt;Nie ma już statusu notatki: „Przeczytana i zrozumiana” i filtra „Do potwierdzenia”.&lt;/li&gt;
+&lt;li&gt;„Usuń notatkę” działa także wtedy, gdy macOS nie wpuszcza pliku do Kosza: notatka trafia wtedy do kosza Głowy w skarbcu.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/czlowiek-futro/mowa-releases/releases/download/glowa-v0.1.87/Glowa-0.1.87.zip" length="12935944" type="application/octet-stream" sparkle:edSignature="jTyfjB1AGWAaLok5xs1ehAMfu2TbNQkYQuRP6m2ebErNqjTNzxceeMz7uribrTXc/I/+xIf1/EtdYLwMk5UOBA==" />
+    </item>
+    <item>
       <title>Głowa 0.1.84</title>
       <pubDate>Sat, 12 Dec 2026 16:28:20 GMT</pubDate>
       <sparkle:version>85</sparkle:version>
