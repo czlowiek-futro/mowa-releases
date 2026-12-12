@@ -6,6 +6,20 @@
     <description>Aktualizacje: Głowa dla macOS</description>
     <language>pl</language>
     <item>
+      <title>Głowa 0.1.84</title>
+      <pubDate>Sat, 12 Dec 2026 16:28:20 GMT</pubDate>
+      <sparkle:version>85</sparkle:version>
+      <sparkle:shortVersionString>0.1.84</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;
+&lt;li&gt;Podprojekty: projekt może należeć do innego projektu, na przykład „Komunikacja marketingowa Głowy” do „Głowy”. Ustawisz to w menu ⋯ projektu, w „Należy do…”.&lt;/li&gt;
+&lt;li&gt;Lista „Projekty” pokazuje podprojekty z wcięciem pod ich projektem, a strona projektu ma sekcję „Podprojekty”. Przełącznik „z podprojektami” pokazuje też ich notatki, tezy i zadania.&lt;/li&gt;
+&lt;li&gt;Słowa kluczowe są teraz zwykłą listą, bez zagnieżdżania. Nic nie ginie: zapis w plikach zostaje.&lt;/li&gt;
+&lt;li&gt;„Uporządkuj tagi” podpowiada, które słowa kluczowe stały pod projektem i powinny być jego podprojektami, a przy każdym projekcie możesz wybrać projekt nadrzędny.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/czlowiek-futro/mowa-releases/releases/download/glowa-v0.1.84/Glowa-0.1.84.zip" length="13108879" type="application/octet-stream" sparkle:edSignature="27LhzSP40zcvyMm3pKq5tAsTHTcPIRYtYFGOOHhKlvFP1MgVtRlbgtOVsSYyFwwEDHPWczk9U9N5qOthTLKODw==" />
+    </item>
+    <item>
       <title>Głowa 0.1.83</title>
       <pubDate>Sat, 12 Dec 2026 15:45:14 GMT</pubDate>
       <sparkle:version>84</sparkle:version>
