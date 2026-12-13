@@ -6,6 +6,27 @@
     <description>Aktualizacje: Głowa dla macOS</description>
     <language>pl</language>
     <item>
+      <title>Głowa 0.1.92</title>
+      <pubDate>Sun, 13 Dec 2026 19:13:08 GMT</pubDate>
+      <sparkle:version>93</sparkle:version>
+      <sparkle:shortVersionString>0.1.92</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;h2&gt;Głowa 0.1.92&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Nowe zadanie otwiera się jak notatka&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Na górze każdej listy zadań jest jeden wiersz „Nowe zadanie” (albo ⌘N). Klik od razu otwiera całe zadanie z kursorem w polu „Kontekst”: piszesz albo dyktujesz przez Mowę (Fn), bez wypełniania pól.&lt;/li&gt;
+&lt;li&gt;Gdy skończysz pisać, AI jednym zapytaniem nada tytuł i dobierze projekty, osoby i słowa kluczowe, jak w notatce. Tytuł możesz też wpisać sam.&lt;/li&gt;
+&lt;li&gt;Termin AI wpisze tylko wtedy, gdy pada wprost, na przykład „do piątku”. Zobaczysz wtedy dopisek „z kontekstu” i przycisk „Usuń”. Zadanie trafi do kogoś innego tylko wtedy, gdy wprost mu je zlecasz. AI niczego nie zgaduje.&lt;/li&gt;
+&lt;li&gt;Krótka linijka, na przykład „Zadzwonić do mamy”, i ⌘↩ wystarczą: linijka staje się tytułem, a AI dobiera tylko tagi. Na dole pojawi się „Dodano do „Nowych” · Otwórz”.&lt;/li&gt;
+&lt;li&gt;Zadanie trafia na listę, z której je dodajesz, na przykład na „Na ten tydzień”, a z wybranej zakładki tagu dostaje ten tag. Puste zadanie po zamknięciu znika bez śladu.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Z wersji 0.1.91&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Pierwsze kliknięcie w kwadracik zadania zaczyna je (W trakcie), drugie odhacza, a z ⌥ odhaczysz od razu.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/czlowiek-futro/mowa-releases/releases/download/glowa-v0.1.92/Glowa-0.1.92.zip" length="14335208" type="application/octet-stream" sparkle:edSignature="NFUObS4iBeBKmNxzjowcIOUqIu3d/2E4+0sT5p7kQBzzQ/7R13hU5KPEO11NJsRzyiArqJfAPDJQGqDgVFoRAQ==" />
+    </item>
+    <item>
       <title>Głowa 0.1.90</title>
       <pubDate>Sat, 12 Dec 2026 21:00:41 GMT</pubDate>
       <sparkle:version>91</sparkle:version>
